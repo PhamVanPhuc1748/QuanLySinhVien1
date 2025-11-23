@@ -1,0 +1,14 @@
+E:\code\baitapvenhaC#\bai2\bai2\bin\Debug\net8.0\bai2.exe
+E:\code\baitapvenhaC#\bai2\bai2\bin\Debug\net8.0\bai2.deps.json
+E:\code\baitapvenhaC#\bai2\bai2\bin\Debug\net8.0\bai2.runtimeconfig.json
+E:\code\baitapvenhaC#\bai2\bai2\bin\Debug\net8.0\bai2.dll
+E:\code\baitapvenhaC#\bai2\bai2\bin\Debug\net8.0\bai2.pdb
+E:\code\baitapvenhaC#\bai2\bai2\obj\Debug\net8.0\bai2.GeneratedMSBuildEditorConfig.editorconfig
+E:\code\baitapvenhaC#\bai2\bai2\obj\Debug\net8.0\bai2.AssemblyInfoInputs.cache
+E:\code\baitapvenhaC#\bai2\bai2\obj\Debug\net8.0\bai2.AssemblyInfo.cs
+E:\code\baitapvenhaC#\bai2\bai2\obj\Debug\net8.0\bai2.csproj.CoreCompileInputs.cache
+E:\code\baitapvenhaC#\bai2\bai2\obj\Debug\net8.0\bai2.dll
+E:\code\baitapvenhaC#\bai2\bai2\obj\Debug\net8.0\refint\bai2.dll
+E:\code\baitapvenhaC#\bai2\bai2\obj\Debug\net8.0\bai2.pdb
+E:\code\baitapvenhaC#\bai2\bai2\obj\Debug\net8.0\bai2.genruntimeconfig.cache
+E:\code\baitapvenhaC#\bai2\bai2\obj\Debug\net8.0\ref\bai2.dll
